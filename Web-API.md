@@ -1,4 +1,4 @@
-Usage of server controller API
+Usage of server API controller:
 > `http://example.com/server/api.php?apikey={APIKEY}&do={METHOD}&{PARAMS}`
 
 Request type is always `GET`. The each method returns JSON with response `result` or `error`:
@@ -11,10 +11,10 @@ Request type is always `GET`. The each method returns JSON with response `result
 Get list of installed servers
 
 *Return*
-> servers array, each item includes: id, status and name
+> servers array where each item includes: id, status and name
 
 *Example*
-> `api.php?do=serverlist
+> `api.php?do=serverlist`
 
     {"result":{"1":{"id":1,"status":true,"hostname":"Server #1"},"2":{"id":2,"status":false,"hostname":"Server #2"}}}
 
@@ -30,7 +30,7 @@ Get status of windows server
 > true (running) or false (stopped)
 
 *Example*
-> `api.php?do=status&id=1
+> `api.php?do=status&id=1`
 
     {"result":false}
 
@@ -44,7 +44,7 @@ Start server
 > true
 
 *Example*
-> `api.php?do=start&id=1
+> `api.php?do=start&id=1`
 
     {"result":true}
 
@@ -59,7 +59,7 @@ Stop server
 > true
 
 *Example*
-> `api.php?do=stop&id=1
+> `api.php?do=stop&id=1`
 
     {"result":true}
 
