@@ -20,8 +20,7 @@ Get list of installed servers
 
 
 ## status
-Get status of windows server
-(service can be started but nfk server is not responding)
+Get status of windows service (service can be started but nfk server is not responding)
 
 *Parameters*
 * **id** - server id
@@ -68,7 +67,7 @@ Edit server name in config
 
 *Parameters*
 * **id** - server id
-* **name** - command text (urlencoded)
+* **name** - new server name (urlencoded)
 
 *Return*
 > edited server name
