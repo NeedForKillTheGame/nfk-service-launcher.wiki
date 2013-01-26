@@ -26,7 +26,7 @@ Get status of windows service (service can be started but nfk server is not resp
 * **id** - server id
 
 *Return*
-> bool (true = running | false = stopped)
+> ?bool (true = running | false = stopped | null = pending)
 
 *Example*
 > `api.php?do=status&id=1`
