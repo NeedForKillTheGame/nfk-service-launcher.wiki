@@ -80,7 +80,7 @@ Stop and then start server
 ## getfile
 Return contents from a specified file. 
 
-Allowed files: maplist.txt, server.cfg, message.cfg, startup.cfg, autoexec.cfg, nfkconfig.cfg, nfksetup.ini
+Allowed files: *maplist.txt, server.cfg, message.cfg, startup.cfg, autoexec.cfg, nfkconfig.cfg, nfksetup.ini, ipban.txt*
 
 *Parameters*
 * **id** - server id
@@ -98,6 +98,8 @@ Allowed files: maplist.txt, server.cfg, message.cfg, startup.cfg, autoexec.cfg, 
 Save file contents from url to a specified file. 
 
 Allowed files the same as in `getfile` method.
+
+Note: file *ipban.txt* is cloned to all servers on the instance!
 
 *Parameters*
 * **id** - server id
@@ -129,7 +131,7 @@ Edit server name in config
     {"result":"^!server name #1"}
 
 ## getlog
-Get log data from a specified position
+Get realtime.log data from a specified position
 
 *Parameters*
 * **id** - server id
