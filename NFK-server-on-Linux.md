@@ -37,7 +37,7 @@ After=xserver.service
 [Service]
 User=root
 Environment=DISPLAY=:0
-ExecStart=/usr/bin/taskset --cpu-list 2 /usr/bin/wine notepad.exe
+ExecStart=/usr/bin/wine notepad.exe
 Restart=on-failure
 
 [Install]
