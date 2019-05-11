@@ -118,7 +118,7 @@ service php7.0-fpm restart
 
 # Настройка серверной части контроллера
 
-1. Скопировать [web/server](https://github.com/NeedForKillTheGame/nfk-service-launcher/tree/master) в папку с веб сервером. Например, чтобы она была доступна через http://server/nfkcontrol/
+1. Скопировать [web/server](https://github.com/NeedForKillTheGame/nfk-service-launcher/tree/master) в папку с веб сервером. Например, чтобы основной скрипт был доступен через http://server/nfkcontrol/api.php
 2. Переименовать `config.php.example -> config.php`, внутри поменять все параметры: 
 ```
 $ApiKey - любой уникальный
