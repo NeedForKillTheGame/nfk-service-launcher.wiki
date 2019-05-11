@@ -130,6 +130,7 @@ $Servers - перечислить в массиве названия папок 
 ```
 %www-data ALL=(ALL:ALL) NOPASSWD: /bin/systemctl start nfk_29995.service
 %www-data ALL=(ALL:ALL) NOPASSWD: /bin/systemctl stop nfk_29995.service
+%www-data ALL=(ALL:ALL) NOPASSWD: /bin/systemctl status nfk_29995.service
 ```
 5. Установить права для записи и чтения для `www-data` на папку с NFK серверами:
 ```
