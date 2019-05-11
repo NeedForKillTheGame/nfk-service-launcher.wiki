@@ -123,7 +123,7 @@ $ApiKey - любой уникальный
 $ServerPath - абсолютный путь к папке, в которой находятся другие папки с NFK сервером
 $Servers - перечислить в массиве названия папок NFK серверов по пути $ServerPath.
 ```
-3. Установить права для запуска на `script/control.sh`
+3. Установить права на запуск `chmod 777 script/control.sh`
 4. `apt-get install sudo` и в файле `/etc/sudoers` разрешить запуск и остановку NFK сервисов для пользователя, под которым запущен веб-сервер (по-умолчанию `www-data`):
 ```
 %www-data ALL=(ALL:ALL) NOPASSWD: /bin/systemctl start nfk_29995.service
