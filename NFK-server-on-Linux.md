@@ -88,10 +88,10 @@ http {
     
     server { 
 	listen 80; 
-	server_name saitnah.com; 
+	server_name localhost; 
 
 	# Путь к папке с кодом
-	root /var/www/saitnah/;
+	root /var/www/;
 
 	index index.php; 
 
