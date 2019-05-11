@@ -113,3 +113,25 @@ listen = /run/php/php7.0-fpm.sock
 nginx -s reload
 service php7.0-fpm restart
 ```
+
+# Настройка серверной части контроллера
+
+1. Скопировать [web/server](https://github.com/NeedForKillTheGame/nfk-service-launcher/tree/master) в папку с веб сервером.
+2. Переименовать `config.php.example -> config.php`, внутри поменять все параметры: 
+```
+$ApiKey - любой уникальный
+$ServerPath - абсолютный путь к папке, в которой находятся другие папки с NFK сервером
+$Servers - перечислить в массиве названия папок NFK серверов по пути $ServerPath.
+```
+3. Установить права для запуска на `script/control.sh`
+4. `apt-get install sudo` и в файле `/etc/sudoers` разрешить запуск и остановку NFK сервисов для пользователя, под которым запущен веб-сервер (по-умолчанию `www-data`):
+```
+%www-data ALL=(ALL:ALL) NOPASSWD: /bin/systemctl start nfk_29995.service
+%www-data ALL=(ALL:ALL) NOPASSWD: /bin/systemctl stop nfk_29995.service
+```
+5. Установить права для записи и чтения для `www-data` на папку с NFK серверами:
+```
+chown -R www-data /usr/local/nfk/
+```
+
+Чтобы управление серверами этого хоста появились на клиентской части контроллера, нужно добавить на него URL по которому доступна настроенная серверная часть, вместе с $ApiKey.
