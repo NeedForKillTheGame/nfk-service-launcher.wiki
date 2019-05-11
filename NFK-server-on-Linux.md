@@ -28,6 +28,7 @@ WantedBy=multi-user.target
 ```
 
 Запускаем Wine отдельно, т.к. иначе он завершается при остановке одного из NFK серверов (если их запущено много). При запущенном notepad.exe Wine будет запущен постоянно.
+
 `nano /etc/systemd/system/wine.service`
 ```
 [Unit]
