@@ -11,7 +11,7 @@ dpkg-reconfigure xserver-xorg-legacy
 ```
 
 # Настройка сервисов 
-Сервис для X сервера
+X сервер необходим для запуска NFK
 `nano /etc/systemd/system/xserver.service`
 ```
 [Unit]
