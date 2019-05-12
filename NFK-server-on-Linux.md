@@ -11,7 +11,7 @@ dpkg-reconfigure xserver-xorg-legacy
 ```
 
 # Настройка сервисов 
-
+Сервис для X сервера
 `nano /etc/systemd/system/xserver.service`
 ```
 [Unit]
