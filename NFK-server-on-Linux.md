@@ -71,9 +71,9 @@ WantedBy=multi-user.target
 systemctl enable /etc/systemd/system/xserver.service
 systemctl enable /etc/systemd/system/wine.service
 systemctl enable /etc/systemd/system/nfk_29995.service
-systemctl start /etc/systemd/system/xserver.service
-systemctl start /etc/systemd/system/wine.service
-systemctl start /etc/systemd/system/nfk_29995.service
+systemctl start xserver.service
+systemctl start wine.service
+systemctl start nfk_29995.service
 
 ```
 
@@ -119,6 +119,11 @@ listen = /run/php/php7.0-fpm.sock
 nginx -s reload
 service php7.0-fpm restart
 ```
+# Порты
+
+Для работы сервера необходимо открыть игровой UDP порт сервера + TCP порт основного сервера минус 1000 для скачивания карт.
+
+Например, если игровой порт 29995, то порт для карт будет 28995.
 
 # Настройка серверной части контроллера
 
