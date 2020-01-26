@@ -149,3 +149,22 @@ chown -R www-data /usr/local/nfk/
 ```
 ---
 Чтобы управление серверами этого хоста появились на клиентской части контроллера, достаточно добавить в [config.php](https://github.com/NeedForKillTheGame/nfk-service-launcher/blob/master/web/client/config.php.example) на клиенте путь к URL, по которому доступна настроенная серверная часть, вместе с $ApiKey.
+
+6. Cron
+В папке script находятся два скрипта, которые можно добавить в crontab на запуск раз в день:
+```
+0 6 * * * /var/www/html/nfkcontrol/script/restart.sh
+0 6 * * * /var/www/html/nfkcontrol/script/maps_sync.sh
+```
+Первый для перезапуска служб NFK, чтобы они более стабильно работали. В нем нужно изменить названия служб для перезапуска.
+
+Второй для синхронизации карт с удаленного сервера. В нем нужно изменить путь к папке с картами. 
+
+Чтобы не дублировать карты, для них можно создать отдельную папку ссылаться на неё из папки каждого сервера. Структура папок может быть следующей:
+```
+/usr/local/nfk/maps // сюда скачиваются карты
+/usr/local/nfk/29991 // первый сервер
+/usr/local/nfk/29992 // второй сервер
+/usr/local/nfk/29991/SERVER/maps -> /usr/local/nfk/maps // symlink
+/usr/local/nfk/29992/SERVER/maps -> /usr/local/nfk/maps // symlink
+```
