@@ -150,6 +150,11 @@ chown -R www-data /usr/local/nfk/
 ---
 Чтобы управление серверами этого хоста появились на клиентской части контроллера, достаточно добавить в [config.php](https://github.com/NeedForKillTheGame/nfk-service-launcher/blob/master/web/client/config.php.example) на клиенте путь к URL, по которому доступна настроенная серверная часть, вместе с $ApiKey.
 
+Так же установить права на запуск для скриптов
+```
+chmod 777 script/*.sh
+```
+
 6. Cron
 В папке script находятся два скрипта, которые можно добавить в crontab на запуск раз в день:
 ```
